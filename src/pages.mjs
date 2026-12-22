@@ -93,7 +93,6 @@ ${body}
 <li><a href="${youtube}">YouTube</a></li>
 <li><a href="/privacy/">Приватність</a></li>
 <li><a href="/credits/">подяки</a></li>
-<li><a href="${source}">код сайту</a></li>
 <li><button type="button" class="link" data-mode="schizo">шизо версія</button><button type="button" class="link" data-mode="plain">нормальна версія</button></li>
 </ul>
 <p class="footer-note">сайт героїчно навайбкоджений в Claude Code</p>

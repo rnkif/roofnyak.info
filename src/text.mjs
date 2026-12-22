@@ -433,7 +433,8 @@ function removal(source, segment) {
 export async function applyText(source, textPath, label, mode = "cyrillic", skip) {
   const found = extract(source, mode, skip);
   if (!found.length) return source;
-  const edits = existsSync(textPath) ? parse(await readFile(textPath, "utf8")) : new Map();
+  const current = existsSync(textPath) ? await readFile(textPath, "utf8") : "";
+  const edits = parse(current);
   const shortPath = textPath.slice(textPath.indexOf("text/"));
   const complain = (original, reason) => problems.push(`${shortPath}: «${original.length > 70 ? `${original.slice(0, 69)}…` : original}» не застосовано,${reason}`);
 
@@ -470,8 +471,10 @@ export async function applyText(source, textPath, label, mode = "cyrillic", skip
     body += `\n# ↓ цих текстів вже нема в коді (їх переписали чі прибрали). твої правки лежать тут шоб не пропали,якшо текст вернеться вони знов спрацюють. можна стерти\n`;
     for (const [original, edited] of orphans) body += `\n${original}\n→ ${edited}\n`;
   }
-  await mkdir(dirname(textPath), { recursive: true });
-  await writeFile(textPath, body);
+  if (body !== current) {
+    await mkdir(dirname(textPath), { recursive: true });
+    await writeFile(textPath, body);
+  }
 
   const units = [];
   const cut = (from, to) => units.push({ start: from, end: to, render: () => "" });

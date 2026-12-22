@@ -2,6 +2,7 @@ const email = "rnk@roofnyak.info";
 const pgp = "34F8 BB03 CB86 3715 DBC7 4BDA B36B 1A4E FEB2 44FF";
 const youtube = "https://www.youtube.com/@Roofnyak";
 const steam = "https://steamcommunity.com/id/Roofnyak";
+const source = "https://github.com/rnkif/roofnyak.info";
 
 function escape(text) {
     return String(text).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -92,6 +93,7 @@ ${body}
 <li><a href="${youtube}">YouTube</a></li>
 <li><a href="/privacy/">Приватність</a></li>
 <li><a href="/credits/">подяки</a></li>
+<li><a href="${source}">код сайту</a></li>
 <li><button type="button" class="link" data-mode="schizo">шизо версія</button><button type="button" class="link" data-mode="plain">нормальна версія</button></li>
 </ul>
 <p class="footer-note">сайт героїчно навайбкоджений в Claude Code</p>
@@ -244,6 +246,7 @@ export function credits(list) {
 <h1>подяки</h1>
 <p>код який я взяв у інших,і те на шо дивився коли робив сайт<br>
 "взято" значить шо код працює тут як є,"натхнення" значить шо підглянув ідею,а код свій</p>
+<p>код самого сайту відкритий під AGPL-3.0: <a href="${source}">github.com/rnkif/roofnyak.info</a></p>
 </div>
 <div class="table-scroll">
 <table class="data">

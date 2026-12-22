@@ -103,7 +103,15 @@ await write("about/index.html", pages.about());
 await write("privacy/index.html", pages.privacy(built));
 await write("credits/index.html", pages.credits(credits));
 await write("404.html", pages.notFound());
-await write("sitemap.xml", pages.sitemap(built));
+const lastChange = async (...files) => {
+  const times = await Promise.all(files.map((file) => stat(join(root, file)).then((info) => info.mtimeMs, () => 0)));
+  return new Date(Math.max(...times)).toISOString().slice(0, 10);
+};
+const changed = {};
+for (const path of ["/", "/about/", "/privacy/", "/credits/"]) changed[path] = await lastChange("src/pages.mjs", "text/pages.txt", ...(path === "/credits/" ? ["src/credits.mjs", "text/credits.txt"] : []));
+for (const tool of built.flatMap((category) => category.tools)) changed[`/${tool.id}/`] = await lastChange(`src/static/js/tools/${tool.id}.js`, `text/js/tools/${tool.id}.txt`, `src/static/css/${tool.id}.css`);
+await write("sitemap.xml", pages.sitemap(built, changed));
+await write("robots.txt", "User-agent: *\nDisallow: /models/\nDisallow: /404\n\nSitemap: https://roofnyak.info/sitemap.xml\n");
 
 for (const category of built) {
   for (const tool of category.tools) {

@@ -17,8 +17,12 @@ function rich(text) {
         .replace(/\n/g, "<br>\n");
 }
 
+function bare(text) {
+    return String(text).replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1").replace(/\*\*|~~|`/g, "").replace(/(^|[^\w*])\*([^*\s][^*]*)\*/g, "$1$2").replace(/\n/g, " ");
+}
+
 function plain(text) {
-    return escape(String(text).replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1").replace(/\*\*|~~|`/g, "").replace(/(^|[^\w*])\*([^*\s][^*]*)\*/g, "$1$2").replace(/\n/g, " "));
+    return escape(bare(text));
 }
 
 function soft(text) {
@@ -35,7 +39,23 @@ function navLink(href, label, current) {
     return `<a href="${href}"${href === current ? ' aria-current="page"' : ""}>${rich(label)}</a>`;
 }
 
-function layout({ title, description, path, body, script = "", stylesheet = "", page = "", noindex = false }) {
+const origin = "https://roofnyak.info";
+
+function layout({ title, description, path, body, script = "", stylesheet = "", page = "", noindex = false, data = null }) {
+    const share = noindex
+        ? '<meta name="robots" content="noindex">\n'
+        : `<link rel="canonical" href="${origin}${path}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="roofnyak.info">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="${plain(title)}">
+<meta property="og:description" content="${plain(description)}">
+<meta property="og:url" content="${origin}${path}">
+<meta property="og:image" content="${origin}/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+${data ? `<script type="application/ld+json">${JSON.stringify(data).replaceAll("<", "\\u003c")}</script>\n` : ""}`;
     return `<!DOCTYPE html>
 <html lang="uk">
 <head>
@@ -43,7 +63,8 @@ function layout({ title, description, path, body, script = "", stylesheet = "", 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${plain(title)}</title>
 <meta name="description" content="${plain(description)}">
-${noindex ? '<meta name="robots" content="noindex">\n' : ""}<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<meta name="theme-color" content="#000000">
+${share}<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/icon.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script>if (localStorage.getItem("roofnyak:schizo") === "true") document.documentElement.classList.add("schizo");</script>
@@ -107,6 +128,7 @@ ${category.tools.map((tool) => toolItem(tool, true)).join("\n")}
         description: "айпі,конвертери,кодування,калькулятори для паяльника і тести заліза,все рахується прямо в браузері",
         path: "/",
         page: "home",
+        data: { "@context": "https://schema.org", "@type": "WebSite", name: "roofnyak.info", url: `${origin}/`, inLanguage: "uk" },
         body: `<h1>Інструменти</h1>
 <p class="lead">дарова,я руфняк<br>
 тут лежить ${count} ${plural(count, "штука", "штуки", "штук")} усілякої хуйні,яку я заєбався шукати по різних сайтах<br>
@@ -134,6 +156,18 @@ export function tool(item, category, hasStylesheet) {
         title: `${item.name} - roofnyak.info`,
         description: item.desc,
         path: `/${item.id}/`,
+        data: [
+            { "@context": "https://schema.org", "@type": "WebApplication", name: bare(item.name), description: bare(item.desc), url: `${origin}/${item.id}/`, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", inLanguage: "uk", isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "UAH" } },
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                itemListElement: [
+                    { "@type": "ListItem", position: 1, name: "roofnyak.info", item: `${origin}/` },
+                    { "@type": "ListItem", position: 2, name: bare(category.name), item: `${origin}/#${category.id}` },
+                    { "@type": "ListItem", position: 3, name: bare(item.name), item: `${origin}/${item.id}/` },
+                ],
+            },
+        ],
         stylesheet: hasStylesheet ? `/css/${item.id}.css` : "",
         body: `<p class="crumbs"><a href="/#${category.id}">${rich(category.name)}</a></p>
 <h1>${rich(item.name)}</h1>
@@ -258,11 +292,11 @@ export function notFound() {
     });
 }
 
-export function sitemap(categories) {
+export function sitemap(categories, changed = {}) {
     const paths = ["/", "/about/", "/privacy/", "/credits/", ...categories.flatMap((category) => category.tools.map((item) => `/${item.id}/`))];
     return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${paths.map((path) => `<url><loc>https://roofnyak.info${path}</loc></url>`).join("\n")}
+${paths.map((path) => `<url><loc>${origin}${path}</loc>${changed[path] ? `<lastmod>${changed[path]}</lastmod>` : ""}</url>`).join("\n")}
 </urlset>
 `;
 }

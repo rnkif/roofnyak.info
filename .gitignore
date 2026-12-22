@@ -3,3 +3,5 @@ models/
 node_modules/
 *.part
 .DS_Store
+server/ytdlp-proxy/ytdlp-proxy
+server/gallery-sync/gallery-sync

@@ -1,0 +1,124 @@
+.gamepad + .gamepad {
+  margin-top: 40px;
+}
+
+.gamepad h2 {
+  margin-top: 0;
+  word-break: break-word;
+}
+
+.gamepad-sticks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 16px 0;
+}
+
+.gamepad-stick {
+  margin: 0;
+}
+
+.gamepad-stick .area {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  border: 1px solid var(--field-line);
+  border-radius: 50%;
+}
+
+.gamepad-stick .area::before,
+.gamepad-stick .area::after {
+  content: "";
+  position: absolute;
+  background: var(--line);
+}
+
+.gamepad-stick .area::before {
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+}
+
+.gamepad-stick .area::after {
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+}
+
+.gamepad-stick .dot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  margin: -8px 0 0 -8px;
+  border-radius: 50%;
+  background: var(--accent);
+  z-index: 1;
+}
+
+.gamepad-stick figcaption {
+  margin-top: 8px;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+
+.gamepad-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 16px 0;
+}
+
+.gamepad-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  height: 44px;
+  padding: 0 8px;
+  border: 1px solid var(--field-line);
+  border-radius: 4px;
+  overflow: hidden;
+  font-size: 14px;
+}
+
+.gamepad-button .fill {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 0;
+  background: var(--accent);
+  opacity: 0.35;
+}
+
+.gamepad-button span:last-child {
+  position: relative;
+}
+
+.gamepad-button.tested {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.gamepad-button.down {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.gamepad-axis {
+  display: grid;
+  grid-template-columns: 70px 1fr 70px;
+  align-items: center;
+  gap: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.gamepad-axis meter {
+  width: 100%;
+}

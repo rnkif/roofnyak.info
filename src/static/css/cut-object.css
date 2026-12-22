@@ -1,0 +1,28 @@
+.cut-stage {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 16px;
+  border-radius: var(--radius);
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+
+.cut-result {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+  margin: 16px 0;
+}
+
+.cut-result img {
+  width: 220px;
+  max-width: 100%;
+  border-radius: var(--radius);
+  background: repeating-conic-gradient(#d9d9d9 0 25%, #fff 0 50%) 0 0 / 12px 12px;
+}
+
+.cut-result > div {
+  flex: 1 1 240px;
+}

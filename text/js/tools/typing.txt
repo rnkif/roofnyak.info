@@ -1,0 +1,57 @@
+# js/tools/typing.js (сторінка roofnyak.info/typing/)
+# зверху оригінал,під стрілкою твоя версія. міняй тільки те шо після "→ ",оригінал не чіпай. якшо після стрілки пусто,цей текст видаляється. \n це новий рядок
+# {1},{2}... це те шо підставляє код (число,імʼя файлу,розмір). рядок з # над текстом каже шо це. їх можна переставляти,повторювати чі прибрати,нових номерів не буває
+# markdown: **жирний**, *курсив*, [посилання](https://...), `код`, ~~закреслений~~. якшо в якомусь місці він показується як є,значить там тільки простий текст
+# build перевіряє правки: якшо правка зламає код,вона не застосується,а build напише яка і чому
+
+і в на що як так але це був вона він вони ми ти я мене тебе його її їх бути мати знати могти хотіти казати робити йти бачити дати взяти жити думати сказати день рік час раз люди життя рука око слово справа місто країна земля вода хата вікно двері стіл книга школа робота дорога ніч ранок вечір сонце небо зима літо весна осінь новий старий великий малий добрий гарний перший останній інший кожен весь сам дуже тепер тоді тут там завжди ніколи вже ще теж тільки навіть може треба можна чому коли де куди звідки скільки
+→ і в на що як так але це був вона він вони ми ти я мене тебе його її їх бути мати знати могти хотіти казати робити йти бачити дати взяти жити думати сказати день рік час раз люди життя рука око слово справа місто країна земля вода хата вікно двері стіл книга школа робота дорога ніч ранок вечір сонце небо зима літо весна осінь новий старий великий малий добрий гарний перший останній інший кожен весь сам дуже тепер тоді тут там завжди ніколи вже ще теж тільки навіть може треба можна чому коли де куди звідки скільки
+
+the be to of and a in that have it for not on with he as you do at this but his by from they we say her she or an will my one all would there their what so up out if about who get which go me when make can like time no just him know take people into year your good some could them see other than then now look only come its over think also back after use two how our work first well way even new want because any these give day most us
+→ the be to of and a in that have it for not on with he as you do at this but his by from they we say her she or an will my one all would there their what so up out if about who get which go me when make can like time no just him know take people into year your good some could them see other than then now look only come its over think also back after use two how our work first well way even new want because any these give day most us
+
+мова
+→ мова
+
+українська
+→ українська
+
+english
+→ english
+
+слів
+→ слів
+
+15
+→ 15
+
+30
+→ 30
+
+60
+→ 60
+
+друкуй тут
+→ друкуй тут
+
+знаків за хвилину
+→ знаків за хвилину
+
+-
+→ -
+
+слів за хвилину
+→ слів за хвилину
+
+точність
+→ точність
+
+рекорд
+→ рекорд
+
+заново
+→ заново
+
+# {1} = record
+{1} слів/хв
+→ {1} слів/хв

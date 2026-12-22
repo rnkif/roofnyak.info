@@ -1,0 +1,125 @@
+# catalog/dev.mjs
+# зверху оригінал,під стрілкою твоя версія. міняй тільки те шо після "→ ",оригінал не чіпай. якшо після стрілки пусто,цей текст видаляється. \n це новий рядок
+# {1},{2}... це те шо підставляє код (число,імʼя файлу,розмір). рядок з # над текстом каже шо це. їх можна переставляти,повторювати чі прибрати,нових номерів не буває
+# markdown: **жирний**, *курсив*, [посилання](https://...), `код`, ~~закреслений~~. якшо в якомусь місці він показується як є,значить там тільки простий текст
+# build перевіряє правки: якшо правка зламає код,вона не застосується,а build напише яка і чому
+
+Для розробників
+→ для розробників
+
+JSON: форматування
+→ JSON: форматування
+
+форматує,стискає і знаходить помилку в JSON
+→ форматує,стискає і знаходить помилку в JSON
+
+json format pretty validate minify beautify
+→ json format pretty validate minify beautify
+
+Тестер регулярок
+→ тестер регулярок
+
+перевірка регулярки з підсвіткою збігів і груп
+→ перевірка регулярки з підсвіткою збігів і груп
+
+regex regexp тестер регулярний вираз
+→ regex regexp тестер регулярний вираз
+
+Cron
+→ cron
+
+пояснює cron людською мовою і показує наступні запуски
+→ пояснює cron людською мовою і показує наступні запуски
+
+cron crontab schedule розклад
+→ cron crontab schedule розклад
+
+Unix-час
+→ unix-час
+
+unix timestamp в дату і назад
+→ unix timestamp в дату і назад
+
+unix timestamp epoch time час
+→ unix timestamp epoch time час
+
+Системи числення
+→ системи числення
+
+двійкова,вісімкова,десяткова,шістнадцяткова і люба інша
+→ двійкова,вісімкова,десяткова,шістнадцяткова і люба інша
+
+binary hex octal decimal base convert
+→ binary hex octal decimal base convert
+
+Конвертер кольорів
+→ конвертер кольорів
+
+HEX,RGB,HSL і OKLCH одне в одне
+→ HEX,RGB,HSL і OKLCH одне в одне
+
+color hex rgb hsl oklch колір
+→ color hex rgb hsl oklch колір
+
+Контраст кольорів
+→ контраст кольорів
+
+чі читається текст на цьому фоні,по WCAG
+→ чі читається текст на цьому фоні,по WCAG
+
+contrast wcag accessibility контраст
+→ contrast wcag accessibility контраст
+
+chmod
+→ chmod
+
+права в лінуксі: 755 в rwxr-xr-x і назад
+→ права в лінуксі: 755 в rwxr-xr-x і назад
+
+chmod permissions linux unix права
+→ chmod permissions linux unix права
+
+px, rem, em
+→ px, rem, em
+
+px,rem і em з урахуванням базового шрифта
+→ px,rem і em з урахуванням базового шрифта
+
+css px rem em pt units
+→ css px rem em pt units
+
+HTML-пісочниця
+→ HTML-пісочниця
+
+HTML,CSS і JS з переглядом наживо
+→ HTML,CSS і JS з переглядом наживо
+
+html css js playground codepen пісочниця
+→ html css js playground codepen пісочниця
+
+Тінь CSS
+→ тінь CSS
+
+box-shadow з переглядом,шоб не підбирати цифри наосліп
+→ box-shadow з переглядом,шоб не підбирати цифри наосліп
+
+box shadow css тінь
+→ box shadow css тінь
+
+Градієнт CSS
+→ градієнт CSS
+
+лінійний і радіальний градієнт з готовим CSS
+→ лінійний і радіальний градієнт з готовим CSS
+
+gradient css градієнт
+→ gradient css градієнт
+
+JSON у TypeScript
+→ JSON у TypeScript
+
+типи TypeScript з прикладу JSON
+→ типи TypeScript з прикладу JSON
+
+json typescript types interface
+→ json typescript types interface

@@ -1,0 +1,107 @@
+# catalog/encode.mjs
+# зверху оригінал,під стрілкою твоя версія. міняй тільки те шо після "→ ",оригінал не чіпай. якшо після стрілки пусто,цей текст видаляється. \n це новий рядок
+# {1},{2}... це те шо підставляє код (число,імʼя файлу,розмір). рядок з # над текстом каже шо це. їх можна переставляти,повторювати чі прибрати,нових номерів не буває
+# markdown: **жирний**, *курсив*, [посилання](https://...), `код`, ~~закреслений~~. якшо в якомусь місці він показується як є,значить там тільки простий текст
+# build перевіряє правки: якшо правка зламає код,вона не застосується,а build напише яка і чому
+
+Кодування
+→ кодування
+
+Base64
+→ base64
+
+текст в Base64 і назад,кирилиця без кракозябр
+→ текст в Base64 і назад,кирилиця без кракозябр
+
+base64 encode decode
+→ base64 encode decode
+
+Файл у Base64
+→ файл у Base64
+
+файл в Base64 чі data URI і назад в файл
+→ файл в Base64 чі data URI і назад в файл
+
+base64 file data uri картинка
+→ base64 file data uri картинка
+
+URL-кодування
+→ URL-кодування
+
+кодує і розкодовує оці %D0%BF%D1%80
+→ кодує і розкодовує оці %D0%BF%D1%80
+
+url encode decode percent urlencode
+→ url encode decode percent urlencode
+
+HTML-сутності
+→ HTML-сутності
+
+&lt;,&amp;,&quot; і решта в символи і назад
+→ &lt;,&amp;,&quot; і решта в символи і назад
+
+html entities escape unescape
+→ html entities escape unescape
+
+Текст у hex і двійковий
+→ текст у hex і двійковий
+
+байти тексту в hex,двійковому чі десятковому і назад
+→ байти тексту в hex,двійковому чі десятковому і назад
+
+hex binary ascii bytes двійковий
+→ hex binary ascii bytes двійковий
+
+Base32
+→ base32
+
+Base32 і Base32hex туди і назад
+→ base32 і Base32hex туди і назад
+
+base32 encode decode
+→ base32 encode decode
+
+Розбір JWT
+→ розбір JWT
+
+шо всередині JWT-токена і чі він ще живий
+→ шо всередині JWT-токена і чі він ще живий
+
+jwt token decode json web token
+→ jwt token decode json web token
+
+Unicode-екранування
+→ unicode-екранування
+
+текст в \\u0444 і назад
+→ текст в \\u0444 і назад
+
+unicode escape \\u unescape
+→ unicode escape \\u unescape
+
+Punycode
+→ punycode
+
+кирилічні домени в xn-- і назад
+→ кирилічні домени в xn-- і назад
+
+punycode idn домен xn--
+→ punycode idn домен xn--
+
+Кракозябри
+→ кракозябри
+
+лікує кракозябри після кривого кодування: Ïðèâ³ò → Привіт
+→ лікує кракозябри після кривого кодування: Ïðèâ³ò → Привіт
+
+mojibake кодування cp1251 koi8 кракозябри encoding
+→ mojibake кодування cp1251 koi8 кракозябри encoding
+
+Екранування рядків
+→ екранування рядків
+
+екранування для JSON,JS,HTML,SQL,регулярок і shell
+→ екранування для JSON,JS,HTML,SQL,регулярок і shell
+
+escape string json sql regex shell
+→ escape string json sql regex shell

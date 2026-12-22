@@ -1,0 +1,8 @@
+.touch-area {
+  display: block;
+  width: 100%;
+  height: 60vh;
+  border: 1px solid var(--field-line);
+  border-radius: var(--radius);
+  touch-action: none;
+}

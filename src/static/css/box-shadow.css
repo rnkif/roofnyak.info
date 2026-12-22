@@ -1,0 +1,20 @@
+.shadow-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 240px;
+  margin-bottom: 16px;
+  border-radius: var(--radius);
+  background: var(--soft);
+}
+
+.shadow-box {
+  width: 140px;
+  height: 140px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.shadow-layer {
+  margin-bottom: 24px;
+}

@@ -1,0 +1,36 @@
+.diff {
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-family: var(--mono);
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-x: auto;
+}
+
+.diff .line {
+  display: block;
+  min-height: 1.5em;
+}
+
+.diff ins {
+  background: #1d3b24;
+  color: #b8ecc2;
+}
+
+.diff del {
+  background: #46201e;
+  color: #ffc9c4;
+}
+
+@media (prefers-color-scheme: light) {
+  .diff ins {
+    background: #d9f2dc;
+    color: #0f4d1c;
+  }
+
+  .diff del {
+    background: #fbe0de;
+    color: #7a1712;
+  }
+}

@@ -1,0 +1,20 @@
+export default {
+  id: "security",
+  name: "Безпека",
+  tools: [
+    { id: "password", name: "Генератор паролів", desc: "рандомні паролі потрібної довжини,нормальним криптографічним генератором", keywords: "password generator пароль генератор" },
+    { id: "password-strength", name: "Надійність пароля", desc: "скільки часу будуть брутити твій пароль і шо з ним не так", keywords: "password strength entropy надійність" },
+    { id: "pwned", name: "Чи злитий пароль", desc: "чі є твій пароль в базах зливів Have I Been Pwned", keywords: "pwned leak hibp витік злитий", external: "на api.pwnedpasswords.com летять тільки перші 5 символів SHA-1 хеша пароля" },
+    { id: "hash", name: "Хеш тексту", desc: "MD5,SHA-1,SHA-256,SHA-512 і CRC32 від тексту", keywords: "hash md5 sha1 sha256 sha512 crc32 хеш" },
+    { id: "file-hash", name: "Контрольна сума файлу", desc: "SHA-256,MD5 і інші суми файлу,і звірка з тою шо дали на сайті", keywords: "checksum file hash sha256 md5 iso" },
+    { id: "hmac", name: "HMAC", desc: "підпис повідомлення ключем: HMAC-SHA-256,SHA-1,SHA-512", keywords: "hmac signature підпис" },
+    { id: "bcrypt", name: "bcrypt", desc: "bcrypt хеш пароля і перевірка пароля по хешу", keywords: "bcrypt hash password" },
+    { id: "htpasswd", name: "htpasswd", desc: "рядок для .htpasswd,шоб закрити шось паролем в nginx чі апачі", keywords: "htpasswd basic auth nginx apache" },
+    { id: "encrypt-text", name: "Шифрування тексту", desc: "AES-256 з паролем,розшифрувати можна тут же якшо знаєш пароль", keywords: "encrypt decrypt aes шифрування текст" },
+    { id: "encrypt-file", name: "Шифрування файлів", desc: "шифрує любий файл паролем (AES-256) і назад", keywords: "encrypt file aes шифрування файл" },
+    { id: "cert", name: "Розбір сертифіката", desc: "кому виданий сертифікат,хто його підписав і до коли він живий", keywords: "certificate x509 pem ssl tls сертифікат" },
+    { id: "ciphers", name: "Класичні шифри", desc: "цезар,ROT13,атбаш і віженер", keywords: "caesar rot13 vigenere atbash шифр" },
+    { id: "stego", name: "Текст у картинці", desc: "ховає повідомлення в пікселях PNG і дістає назад", keywords: "steganography стеганографія приховати" },
+    { id: "token", name: "Випадковий ключ", desc: "токени і секрети: hex,base64,букви з цифрами", keywords: "random token secret api key ключ" },
+  ],
+};

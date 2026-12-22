@@ -1,0 +1,30 @@
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin: 0 0 16px;
+  list-style: none;
+}
+
+.buttons li {
+  padding: 6px 12px;
+  border: 1px solid var(--field-line);
+  border-radius: 4px;
+  transition: background-color 150ms;
+}
+
+.buttons .tested {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.buttons .down {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.pad {
+  cursor: crosshair;
+}

@@ -1,0 +1,21 @@
+[Unit]
+Description=yt-dlp CORS proxy for roofnyak.info
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/opt/ytdlp-proxy/ytdlp-proxy
+Environment=ALLOWED_ORIGINS=https://roofnyak.info
+Environment=LISTEN=127.0.0.1:8787
+DynamicUser=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

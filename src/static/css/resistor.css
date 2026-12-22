@@ -1,0 +1,13 @@
+.band {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.band select {
+  flex: 1;
+}
+
+.band .swatch {
+  flex: none;
+}

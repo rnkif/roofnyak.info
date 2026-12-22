@@ -1,0 +1,59 @@
+.keyboard {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.keyboard:focus-visible {
+  outline: 2px solid var(--accent);
+}
+
+.keyboard .block {
+  display: grid;
+  gap: 4px;
+  align-content: start;
+  flex: none;
+}
+
+.keyboard .keys {
+  display: flex;
+  gap: 4px;
+  height: 38px;
+}
+
+.keyboard .keys:first-child {
+  margin-bottom: 8px;
+}
+
+.keyboard .key {
+  flex: none;
+  width: calc(var(--w, 1) * 38px + (var(--w, 1) - 1) * 4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--field-line);
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  transition: background-color 150ms;
+}
+
+.keyboard .gap {
+  border-color: transparent;
+}
+
+.keyboard .tested {
+  background: var(--soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.keyboard .down {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}

@@ -1,0 +1,14 @@
+.grid td,
+.grid th {
+  padding: 4px 8px 4px 0;
+  border: 0;
+}
+
+.grid input,
+.grid select {
+  min-width: 140px;
+}
+
+.grid thead input {
+  font-weight: 600;
+}

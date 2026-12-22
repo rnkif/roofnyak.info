@@ -1,0 +1,16 @@
+.pad {
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pad.go {
+  background: var(--ok);
+  border-color: var(--ok);
+  color: var(--bg);
+}
+
+.pad.early {
+  border-color: var(--error);
+  color: var(--error);
+}

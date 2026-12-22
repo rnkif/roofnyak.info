@@ -1,0 +1,45 @@
+.cutouts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.cutouts figure {
+  margin: 0;
+}
+
+.cutouts img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  background: repeating-conic-gradient(#d9d9d9 0 25%, #fff 0 50%) 0 0 / 16px 16px;
+}
+
+.cutouts figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  margin-top: 6px;
+  font-size: 15px;
+  word-break: break-all;
+}
+
+.cutouts figure {
+  cursor: pointer;
+  padding: 6px;
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+}
+
+.cutouts figure.selected {
+  border-color: var(--accent);
+}
+
+.cutouts .placeholder {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius);
+  background: var(--line);
+}

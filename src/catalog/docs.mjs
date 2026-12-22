@@ -1,0 +1,22 @@
+export default {
+  id: "docs",
+  name: "Документи й дані",
+  tools: [
+    { id: "pdf-compress", name: "стиснути PDF", desc: "жме важкі PDF зі сканами і фотками в рази,файл нікуди не вантажиться", keywords: "compress pdf reduce size shrink ghostscript стиснути pdf зменшити розмір", heavy: 16 },
+    { id: "pdf-merge", name: "Об'єднати PDF", desc: "кілька PDF в один,в потрібному порядку", keywords: "pdf merge combine об'єднати" },
+    { id: "pdf-split", name: "Розділити PDF", desc: "витягує потрібні сторінки чі ріже PDF на окремі файли", keywords: "pdf split extract pages розділити сторінки" },
+    { id: "pdf-rotate", name: "Повернути сторінки PDF", desc: "повертає всі чі окремі сторінки на 90° чі 180°", keywords: "pdf rotate повернути" },
+    { id: "pdf-meta", name: "Метадані PDF", desc: "шо палить PDF: автор,прога,дати,і як це прибрати", keywords: "pdf metadata author метадані автор" },
+    { id: "images-pdf", name: "Картинки в PDF", desc: "фотки чі скани в один PDF,сторінка на картинку", keywords: "images to pdf jpg pdf скани" },
+    { id: "zip-create", name: "Створити ZIP", desc: "пакує файли в ZIP", keywords: "zip archive архів запакувати" },
+    { id: "zip-extract", name: "Розпакувати ZIP", desc: "показує шо лежить в ZIP і дає скачати файли окремо", keywords: "unzip extract archive розпакувати" },
+    { id: "csv-json", name: "CSV і JSON", desc: "таблиця CSV в JSON і назад", keywords: "csv json convert таблиця" },
+    { id: "json-yaml", name: "JSON і YAML", desc: "JSON в YAML і назад", keywords: "json yaml yml convert" },
+    { id: "json-xml", name: "JSON і XML", desc: "JSON в XML і назад", keywords: "json xml convert" },
+    { id: "csv-view", name: "Переглянути CSV", desc: "CSV таблицею,з експортом в Markdown і HTML", keywords: "csv viewer table excel таблиця" },
+    { id: "markdown", name: "Markdown у HTML", desc: "Markdown з переглядом і готовим HTML", keywords: "markdown md html preview" },
+    { id: "html-markdown", name: "HTML у Markdown", desc: "HTML розмітка в Markdown", keywords: "html to markdown md turndown" },
+    { id: "md-table", name: "Таблиця Markdown", desc: "редактор таблиці з готовим Markdown", keywords: "markdown table generator таблиця" },
+    { id: "subtitles", name: "Субтитри", desc: "SRT в VTT і назад,і зсув таймінгу якшо субтитри їдуть", keywords: "subtitles srt vtt субтитри зсув" },
+  ],
+};

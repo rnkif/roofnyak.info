@@ -1,0 +1,22 @@
+export default {
+  id: "media",
+  name: "Відео й аудіо",
+  tools: [
+    { id: "video-download", name: "скачати відео", desc: "відоси і звук з ютуба,тіктока,інсти,твіттера,реддіта і ще сотень сайтів,справжній yt-dlp прямо в браузері", external: "запити до сайту з відео йдуть через проксі roofnyak.info,бо браузер сам туди не пускає. сайти бачать айпі нашого сервера,а не твій", keywords: "download video youtube tiktok instagram twitter reddit soundcloud yt-dlp downloader mp3 скачати відео завантажити ютуб тікток", heavy: 50 },
+    { id: "video-compress", name: "стиснути відео", desc: "жме відос до потрібного розміру,щоб влазив в дискорд на 10 МБ чі куди треба,можна обрізати і прибрати звук", keywords: "compress video discord 10mb 8mb size reduce mp4 стиснути відео зменшити розмір дискорд" },
+    { id: "audio-midi", name: "звук в ноти", desc: "нейронка від Spotify розбирає мелодію з пісні чі наспіваного в мікрофон і дає MIDI,ще й тональність підкаже", keywords: "audio to midi basic pitch transcription notes melody hum ноти мелодія міді наспівати тональність" },
+    { id: "stems", name: "розділити пісню", desc: "нейронка розбирає трек на вокал,барабани,бас і решту,можна зробити мінус для караоке чі чисту акапелу", keywords: "stem splitter vocal remover karaoke acapella instrumental demucs мінус караоке вокал акапела розділити пісню барабани бас", heavy: 181 },
+    { id: "silence-cut", name: "вирізати тишу", desc: "сам знаходить паузи у відео чі подкасті і вирізає їх,як джамп-кати в ютуберів", keywords: "silence remover cut pauses jump cut auto editor podcast вирізати тишу паузи джамп кат" },
+    { id: "captions", name: "субтитри на відео", desc: "розпізнає мову і вшиває субтитри як в тіктоці,слово за словом з підсвіткою,текст можна поправити", keywords: "captions subtitles burn tiktok reels shorts whisper word by word субтитри вшити тікток шортс", heavy: 564 },
+    { id: "transcribe", name: "мова в текст", desc: "розшифровує голосові,відоси і записи в текст і субтитри SRT,розуміє українську і ще купу мов", keywords: "speech to text transcribe whisper subtitles srt vtt розшифровка голосове субтитри транскрипція", heavy: 564 },
+    { id: "video-gif", name: "Відео в GIF", desc: "шматок відоса в гівку з потрібною шириною і фпс", keywords: "video gif convert mp4 гіфка" },
+    { id: "video-frame", name: "Кадр з відео", desc: "зберігає любий кадр з відоса в PNG чі JPG", keywords: "video frame screenshot кадр скріншот" },
+    { id: "video-audio", name: "Звук з відео", desc: "витягує звук з відоса в MP3 чі WAV", keywords: "extract audio video mp3 wav звук" },
+    { id: "audio-convert", name: "Конвертер аудіо", desc: "MP3,OGG,M4A,FLAC і WAV в MP3 чі WAV", keywords: "audio convert mp3 wav ogg flac m4a конвертер" },
+    { id: "audio-cut", name: "Обрізати аудіо", desc: "вирізає шматок пісні чі запису,з плавним початком і кінцем", keywords: "cut trim audio обрізати рингтон" },
+    { id: "audio-volume", name: "Гучність аудіо", desc: "нормалізація і підсилення гучності", keywords: "volume normalize gain гучність" },
+    { id: "audio-speed", name: "Швидкість і реверс", desc: "прискорює,сповільнює чі розвертає звук задом наперед", keywords: "speed reverse slowed sped up швидкість реверс" },
+    { id: "screen-record", name: "Запис екрана", desc: "пише екран,вікно чі вкладку у відео WebM", keywords: "screen recorder запис екрана webm" },
+    { id: "voice-record", name: "Диктофон", desc: "запис з мікро,зберігає в WebM,WAV чі MP3", keywords: "voice recorder диктофон мікрофон запис" },
+  ],
+};

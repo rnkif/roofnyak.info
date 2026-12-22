@@ -1,0 +1,15 @@
+.playground-frame {
+  display: block;
+  width: 100%;
+  height: 360px;
+  border: 1px solid var(--field-line);
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+.playground-console {
+  max-height: 200px;
+  overflow: auto;
+  margin: 8px 0 0;
+  font-size: 14px;
+}

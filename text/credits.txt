@@ -1,0 +1,266 @@
+# credits.mjs
+# зверху оригінал,під стрілкою твоя версія. міняй тільки те шо після "→ ",оригінал не чіпай. якшо після стрілки пусто,цей текст видаляється. \n це новий рядок
+# {1},{2}... це те шо підставляє код (число,імʼя файлу,розмір). рядок з # над текстом каже шо це. їх можна переставляти,повторювати чі прибрати,нових номерів не буває
+# markdown: **жирний**, *курсив*, [посилання](https://...), `код`, ~~закреслений~~. якшо в якомусь місці він показується як є,значить там тільки простий текст
+# build перевіряє правки: якшо правка зламає код,вона не застосується,а build напише яка і чому
+
+pdf-lib
+→ pdf-lib
+
+MIT
+→ MIT
+
+всі інструменти з PDF
+→ всі інструменти з PDF
+
+взято
+→ взято
+
+fflate
+→ fflate
+
+ZIP-архіви
+→ ZIP-архіви
+
+js-yaml
+→ js-yaml
+
+JSON і YAML
+→ JSON і YAML
+
+marked
+→ marked
+
+markdown у HTML
+→ markdown у HTML
+
+turndown
+→ turndown
+
+HTML у markdown
+→ HTML у markdown
+
+lamejs
+→ lamejs
+
+LGPL-3.0
+→ LGPL-3.0
+
+запис MP3 в аудіо-інструментах
+→ запис MP3 в аудіо-інструментах
+
+bcrypt.js
+→ bcrypt.js
+
+BSD-3-Clause
+→ BSD-3-Clause
+
+bcrypt і htpasswd
+→ bcrypt і htpasswd
+
+qrcode-generator
+→ qrcode-generator
+
+генератор QR-кодів
+→ генератор QR-кодів
+
+jsQR
+→ jsQR
+
+Apache-2.0
+→ Apache-2.0
+
+читалка QR-кодів з картинки і камери
+→ читалка QR-кодів з картинки і камери
+
+yt-dlp
+→ yt-dlp
+
+Unlicense
+→ Unlicense
+
+скачати відео
+→ скачати відео
+
+yt-dlp-wasm
+→ yt-dlp-wasm
+
+AGPL-3.0
+→ AGPL-3.0
+
+yt-dlp в браузері через Pyodide
+→ yt-dlp в браузері через Pyodide
+
+Pyodide
+→ Pyodide
+
+MPL-2.0
+→ MPL-2.0
+
+Python в браузері для yt-dlp
+→ Python в браузері для yt-dlp
+
+ffmpeg.wasm
+→ ffmpeg.wasm
+
+зведення відео і звуку після завантаження
+→ зведення відео і звуку після завантаження
+
+Ghostscript
+→ Ghostscript
+
+стиснення PDF (GhostPDL в WebAssembly від okathira)
+→ стиснення PDF (GhostPDL в WebAssembly від okathira)
+
+Bergamot / Firefox Translations
+→ Bergamot / Firefox Translations
+
+перекладач,рушій і моделі uk-en та en-uk від Mozilla
+→ перекладач,рушій і моделі uk-en та en-uk від Mozilla
+
+lilstressor-uk
+→ lilstressor-uk
+
+MIT / Apache-2.0
+→ MIT / Apache-2.0
+
+наголоси,нейронка і токенізатор
+→ наголоси,нейронка і токенізатор
+
+Hunspell
+→ Hunspell
+
+LGPL / MPL
+→ LGPL / MPL
+
+правопис,Hunspell в WebAssembly
+→ правопис,Hunspell в WebAssembly
+
+dictionary-uk
+→ dictionary-uk
+
+GPL-3.0
+→ GPL-3.0
+
+український словник для правопису
+→ український словник для правопису
+
+YuNet (OpenCV Zoo)
+→ YuNet (OpenCV Zoo)
+
+пошук облич (YuNet,MIT) і номерів машин (LPD-YuNet,Apache-2.0)
+→ пошук облич (YuNet,MIT) і номерів машин (LPD-YuNet,Apache-2.0)
+
+csgo-sharecode
+→ csgo-sharecode
+
+формат кодів прицілу CS2 і старих CSGO-кодів
+→ формат кодів прицілу CS2 і старих CSGO-кодів
+
+Basic Pitch (Spotify)
+→ Basic Pitch (Spotify)
+
+звук в ноти: модель і розбір нот
+→ звук в ноти: модель і розбір нот
+
+DDColor
+→ DDColor
+
+розфарбування старих фото (ONNX від irhamtri)
+→ розфарбування старих фото (ONNX від irhamtri)
+
+GFPGAN
+→ GFPGAN
+
+відновлення облич на старих фото
+→ відновлення облич на старих фото
+
+Fixel
+→ Fixel
+
+OFL-1.1
+→ OFL-1.1
+
+шрифт сайту,український,від MacPaw
+→ шрифт сайту,український,від MacPaw
+
+Mediabunny
+→ Mediabunny
+
+стиснення відео прямо в браузері через WebCodecs
+→ стиснення відео прямо в браузері через WebCodecs
+
+transformers.js
+→ transformers.js
+
+запуск нейронок в браузері
+→ запуск нейронок в браузері
+
+ONNX Runtime Web
+→ ONNX Runtime Web
+
+рушій для нейронок (WebGPU і WASM)
+→ рушій для нейронок (WebGPU і WASM)
+
+BiRefNet
+→ BiRefNet
+
+прибрати фон (WebGPU)
+→ прибрати фон (WebGPU)
+
+ormbg
+→ ormbg
+
+прибрати фон (без WebGPU)
+→ прибрати фон (без WebGPU)
+
+LaMa
+→ LaMa
+
+стерти об'єкт (ONNX-версія від Carve)
+→ стерти об'єкт (ONNX-версія від Carve)
+
+SAM 2.1
+→ SAM 2.1
+
+вирізати кліком
+→ вирізати кліком
+
+Swin2SR
+→ Swin2SR
+
+збільшити в 4 рази
+→ збільшити в 4 рази
+
+Depth Anything V2
+→ Depth Anything V2
+
+3D з фотки (модель small)
+→ 3D з фотки (модель small)
+
+HT-Demucs
+→ HT-Demucs
+
+розділити пісню на вокал,барабани,бас і решту
+→ розділити пісню на вокал,барабани,бас і решту
+
+demucs-web
+→ demucs-web
+
+ONNX-версія Demucs для браузера і обробка спектрограм до і після нейронки
+→ ONNX-версія Demucs для браузера і обробка спектрограм до і після нейронки
+
+Whisper
+→ Whisper
+
+мова в текст (large-v3-turbo з WebGPU,small без)
+→ мова в текст (large-v3-turbo з WebGPU,small без)
+
+yyyyyyy.info
+→ yyyyyyy.info
+
+шизо версія: шари з паралаксом, рандомні стилі на кожен елемент
+→ шизо версія
+
+натхнення
+→ натхнення

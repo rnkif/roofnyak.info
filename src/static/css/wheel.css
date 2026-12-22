@@ -1,0 +1,6 @@
+.wheel {
+  display: block;
+  width: min(420px, 100%);
+  height: auto;
+  margin: 0 auto 16px;
+}

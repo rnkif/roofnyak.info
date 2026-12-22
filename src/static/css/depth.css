@@ -1,0 +1,17 @@
+.depth-view {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 16px;
+  border-radius: var(--radius);
+  touch-action: none;
+}
+
+.depth-map {
+  display: block;
+  max-width: 320px;
+  width: 100%;
+  height: auto;
+  margin-bottom: 8px;
+  border-radius: var(--radius);
+}

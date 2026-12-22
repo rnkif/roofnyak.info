@@ -1,0 +1,28 @@
+.typing-text {
+  padding: 16px;
+  border: 1px solid var(--field-line);
+  border-radius: var(--radius);
+  font-size: 20px;
+  line-height: 1.7;
+  user-select: none;
+}
+
+.typing-text .done {
+  color: var(--muted);
+}
+
+.typing-text .wrong {
+  background: #5c1a15;
+  color: #ffd9d4;
+}
+
+.typing-text .cursor {
+  border-left: 2px solid var(--accent);
+}
+
+@media (prefers-color-scheme: light) {
+  .typing-text .wrong {
+    background: #f9d4d0;
+    color: #8c1d18;
+  }
+}

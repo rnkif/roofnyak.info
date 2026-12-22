@@ -1,0 +1,5 @@
+dist/
+models/
+node_modules/
+*.part
+.DS_Store

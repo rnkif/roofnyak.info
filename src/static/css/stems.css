@@ -1,0 +1,39 @@
+.player {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.player input[type="range"] {
+  flex: 1 1 240px;
+}
+
+.player .time {
+  font-variant-numeric: tabular-nums;
+}
+
+.stem-rows {
+  display: grid;
+  gap: 4px 16px;
+  grid-template-columns: max-content 1fr max-content max-content;
+  align-items: center;
+  margin: 16px 0;
+}
+
+.stem-rows output {
+  min-width: 4ch;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 560px) {
+  .stem-rows {
+    grid-template-columns: 1fr max-content;
+  }
+
+  .stem-rows input[type="range"] {
+    grid-column: 1 / -1;
+  }
+}

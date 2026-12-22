@@ -1,0 +1,21 @@
+export default {
+  id: "devices",
+  name: "Перевірка заліза",
+  tools: [
+    { id: "keyboard", name: "Тест клавіатури", desc: "чі всі кнопки на клаві живі,і коди клавіш", keywords: "keyboard test клавіатура клавіші keycode" },
+    { id: "mouse", name: "Тест мишки", desc: "кнопки,подвійний клік,колесо і частота опитування", keywords: "mouse test мишка double click polling rate" },
+    { id: "cps", name: "Кліки за секунду", desc: "скільки кліків в секунду ти видаєш", keywords: "cps click speed кліки" },
+    { id: "reaction", name: "Тест реакції", desc: "час реакції в мілісекундах", keywords: "reaction time реакція" },
+    { id: "refresh-rate", name: "Частота оновлення екрана", desc: "скільки герц реально видає монік в браузері", keywords: "refresh rate hz fps монітор герц" },
+    { id: "dead-pixels", name: "Биті пікселі", desc: "заливає екран кольорами шоб побачити биті пікселі", keywords: "dead pixel stuck монітор пікселі" },
+    { id: "camera", name: "Тест камери", desc: "перевірка вебки,роздільність і фотка", keywords: "webcam camera test вебкамера" },
+    { id: "microphone", name: "Тест мікрофона", desc: "рівень сигналу і запис шоб почути себе", keywords: "microphone test мікрофон" },
+    { id: "speakers", name: "Тест динаміків", desc: "лівий і правий канал і прогін частот", keywords: "speakers headphones stereo left right динаміки навушники" },
+    { id: "gamepad", name: "тест джойстика", desc: "кнопки,стіки,тригери і вібра джойстика чі геймпада,видно навіть дрифт стіків", keywords: "gamepad joystick controller xbox dualshock dualsense джойстик геймпад дрифт drift" },
+    { id: "sens-convert", name: "сенса між іграми", desc: "переводить чутливість мишки з однієї гри в іншу так,щоб поворот був той самий,і рахує см на 360°", keywords: "sensitivity converter cm/360 cs2 valorant overwatch apex minecraft сенса чутливість мишка конвертер" },
+    { id: "cs2-crosshair", name: "приціл CS2", desc: "розбирає і робить коди прицілу CS2,переводить старі CSGO-коди в нові CS-коди і дає команди в консоль", keywords: "cs2 counter strike crosshair code share csgo приціл код кс кс2 конвертер" },
+    { id: "touch", name: "Мультитач", desc: "скільки дотиків одночасно бачить екран", keywords: "multitouch touchscreen тачскрін" },
+    { id: "device-info", name: "Про пристрій", desc: "екран,проц,память,відюха,мова і шо ще видно сайтам", keywords: "device info browser screen gpu fingerprint браузер" },
+    { id: "typing", name: "Швидкість друку", desc: "скільки знаків і слів за хвилину ти друкуєш", keywords: "typing speed wpm друк швидкість" },
+  ],
+};

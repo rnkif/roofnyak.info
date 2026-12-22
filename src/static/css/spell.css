@@ -1,0 +1,30 @@
+.spell-preview {
+  min-height: 4em;
+  padding: 12px 14px;
+  border: 1px solid var(--field-line);
+  border-radius: var(--radius);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.spell-preview mark {
+  background: none;
+  color: inherit;
+  text-decoration: underline wavy #d22;
+  text-decoration-skip-ink: none;
+  text-underline-offset: 3px;
+}
+
+.spell-errors {
+  padding: 0;
+  list-style: none;
+}
+
+.spell-errors li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: baseline;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--field-line);
+}

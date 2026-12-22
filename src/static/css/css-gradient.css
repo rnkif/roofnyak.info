@@ -1,0 +1,12 @@
+.gradient-preview {
+  height: 220px;
+  margin-bottom: 16px;
+  border-radius: var(--radius);
+}
+
+.gradient-stop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0 16px;
+}

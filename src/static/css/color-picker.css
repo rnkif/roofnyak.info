@@ -1,0 +1,6 @@
+#stage {
+  width: auto;
+  max-height: 70vh;
+  touch-action: none;
+  cursor: crosshair;
+}

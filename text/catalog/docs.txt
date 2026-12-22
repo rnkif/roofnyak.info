@@ -1,0 +1,152 @@
+# catalog/docs.mjs
+# зверху оригінал,під стрілкою твоя версія. міняй тільки те шо після "→ ",оригінал не чіпай. якшо після стрілки пусто,цей текст видаляється. \n це новий рядок
+# {1},{2}... це те шо підставляє код (число,імʼя файлу,розмір). рядок з # над текстом каже шо це. їх можна переставляти,повторювати чі прибрати,нових номерів не буває
+# markdown: **жирний**, *курсив*, [посилання](https://...), `код`, ~~закреслений~~. якшо в якомусь місці він показується як є,значить там тільки простий текст
+# build перевіряє правки: якшо правка зламає код,вона не застосується,а build напише яка і чому
+
+Документи й дані
+→ документи й дані
+
+стиснути PDF
+→ стиснути PDF
+
+жме важкі PDF зі сканами і фотками в рази,файл нікуди не вантажиться
+→ жме важкі PDF зі сканами і фотками в рази,файл нікуди не вантажиться
+
+compress pdf reduce size shrink ghostscript стиснути pdf зменшити розмір
+→ compress pdf reduce size shrink ghostscript стиснути pdf зменшити розмір
+
+Об'єднати PDF
+→ об'єднати PDF
+
+кілька PDF в один,в потрібному порядку
+→ кілька PDF в один,в потрібному порядку
+
+pdf merge combine об'єднати
+→ pdf merge combine об'єднати
+
+Розділити PDF
+→ розділити PDF
+
+витягує потрібні сторінки чі ріже PDF на окремі файли
+→ витягує потрібні сторінки чі ріже PDF на окремі файли
+
+pdf split extract pages розділити сторінки
+→ pdf split extract pages розділити сторінки
+
+Повернути сторінки PDF
+→ повернути сторінки PDF
+
+повертає всі чі окремі сторінки на 90° чі 180°
+→ повертає всі чі окремі сторінки на 90° чі 180°
+
+pdf rotate повернути
+→ pdf rotate повернути
+
+Метадані PDF
+→ метадані PDF
+
+шо палить PDF: автор,прога,дати,і як це прибрати
+→ шо палить PDF: автор,прога,дати,і як це прибрати
+
+pdf metadata author метадані автор
+→ pdf metadata author метадані автор
+
+Картинки в PDF
+→ картинки в PDF
+
+фотки чі скани в один PDF,сторінка на картинку
+→ фотки чі скани в один PDF,сторінка на картинку
+
+images to pdf jpg pdf скани
+→ images to pdf jpg pdf скани
+
+Створити ZIP
+→ створити ZIP
+
+пакує файли в ZIP
+→ пакує файли в ZIP
+
+zip archive архів запакувати
+→ zip archive архів запакувати
+
+Розпакувати ZIP
+→ розпакувати ZIP
+
+показує шо лежить в ZIP і дає скачати файли окремо
+→ показує шо лежить в ZIP і дає скачати файли окремо
+
+unzip extract archive розпакувати
+→ unzip extract archive розпакувати
+
+CSV і JSON
+→ CSV і JSON
+
+таблиця CSV в JSON і назад
+→ таблиця CSV в JSON і назад
+
+csv json convert таблиця
+→ csv json convert таблиця
+
+JSON і YAML
+→ JSON і YAML
+
+JSON в YAML і назад
+→ JSON в YAML і назад
+
+json yaml yml convert
+→ json yaml yml convert
+
+JSON і XML
+→ JSON і XML
+
+JSON в XML і назад
+→ JSON в XML і назад
+
+json xml convert
+→ json xml convert
+
+Переглянути CSV
+→ переглянути CSV
+
+CSV таблицею,з експортом в Markdown і HTML
+→ CSV таблицею,з експортом в Markdown і HTML
+
+csv viewer table excel таблиця
+→ csv viewer table excel таблиця
+
+Markdown у HTML
+→ markdown у HTML
+
+Markdown з переглядом і готовим HTML
+→ markdown з переглядом і готовим HTML
+
+markdown md html preview
+→ markdown md html preview
+
+HTML у Markdown
+→ HTML у Markdown
+
+HTML розмітка в Markdown
+→ HTML розмітка в Markdown
+
+html to markdown md turndown
+→ html to markdown md turndown
+
+Таблиця Markdown
+→ таблиця Markdown
+
+редактор таблиці з готовим Markdown
+→ редактор таблиці з готовим Markdown
+
+markdown table generator таблиця
+→ markdown table generator таблиця
+
+Субтитри
+→ субтитри
+
+SRT в VTT і назад,і зсув таймінгу якшо субтитри їдуть
+→ SRT в VTT і назад,і зсув таймінгу якшо субтитри їдуть
+
+subtitles srt vtt субтитри зсув
+→ subtitles srt vtt субтитри зсув

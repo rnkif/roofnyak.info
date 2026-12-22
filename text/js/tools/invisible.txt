@@ -1,0 +1,177 @@
+# js/tools/invisible.js (сторінка roofnyak.info/invisible/)
+# зверху оригінал,під стрілкою твоя версія. міняй тільки те шо після "→ ",оригінал не чіпай. якшо після стрілки пусто,цей текст видаляється. \n це новий рядок
+# {1},{2}... це те шо підставляє код (число,імʼя файлу,розмір). рядок з # над текстом каже шо це. їх можна переставляти,повторювати чі прибрати,нових номерів не буває
+# markdown: **жирний**, *курсив*, [посилання](https://...), `код`, ~~закреслений~~. якшо в якомусь місці він показується як є,значить там тільки простий текст
+# build перевіряє правки: якшо правка зламає код,вона не застосується,а build напише яка і чому
+
+Hangul Filler
+→ Hangul Filler
+
+Braille Pattern Blank
+→ Braille Pattern Blank
+
+Hangul Choseong Filler
+→ Hangul Choseong Filler
+
+Halfwidth Hangul Filler
+→ Halfwidth Hangul Filler
+
+Zero Width Space
+→ Zero Width Space
+
+Zero Width Non-Joiner
+→ Zero Width Non-Joiner
+
+Zero Width Joiner
+→ Zero Width Joiner
+
+Word Joiner
+→ Word Joiner
+
+No-Break Space
+→ No-Break Space
+
+Em Space
+→ Em Space
+
+Ideographic Space
+→ Ideographic Space
+
+Soft Hyphen
+→ Soft Hyphen
+
+Combining Grapheme Joiner
+→ Combining Grapheme Joiner
+
+Arabic Letter Mark
+→ Arabic Letter Mark
+
+Hangul Jungseong Filler
+→ Hangul Jungseong Filler
+
+Mongolian Vowel Separator
+→ Mongolian Vowel Separator
+
+Left-to-Right Mark
+→ Left-to-Right Mark
+
+Right-to-Left Mark
+→ Right-to-Left Mark
+
+Left-to-Right Embedding
+→ Left-to-Right Embedding
+
+Right-to-Left Embedding
+→ Right-to-Left Embedding
+
+Pop Directional Formatting
+→ Pop Directional Formatting
+
+Left-to-Right Override
+→ Left-to-Right Override
+
+Right-to-Left Override
+→ Right-to-Left Override
+
+Function Application
+→ Function Application
+
+Invisible Times
+→ Invisible Times
+
+Invisible Separator
+→ Invisible Separator
+
+Invisible Plus
+→ Invisible Plus
+
+Left-to-Right Isolate
+→ Left-to-Right Isolate
+
+Right-to-Left Isolate
+→ Right-to-Left Isolate
+
+First Strong Isolate
+→ First Strong Isolate
+
+Pop Directional Isolate
+→ Pop Directional Isolate
+
+Zero Width No-Break Space
+→ Zero Width No-Break Space
+
+En Quad
+→ En Quad
+
+Em Quad
+→ Em Quad
+
+En Space
+→ En Space
+
+Three-Per-Em Space
+→ Three-Per-Em Space
+
+Four-Per-Em Space
+→ Four-Per-Em Space
+
+Six-Per-Em Space
+→ Six-Per-Em Space
+
+Figure Space
+→ Figure Space
+
+Punctuation Space
+→ Punctuation Space
+
+Thin Space
+→ Thin Space
+
+Hair Space
+→ Hair Space
+
+Narrow No-Break Space
+→ Narrow No-Break Space
+
+Medium Mathematical Space
+→ Medium Mathematical Space
+
+Tag (прихований символ)
+→ tag (прихований символ)
+
+Порожні символи
+→ порожні символи
+
+Для порожнього ніка в Telegram, Discord чи іграх найчастіше підходять Hangul Filler або Braille Pattern Blank. Якщо один не пройшов, пробуй інший.
+→ для порожнього ніка в Telegram, Discord чи іграх найчастіше підходять Hangul Filler або Braille Pattern Blank. Якщо один не пройшов, пробуй інший.
+
+Символ
+→ символ
+
+Код
+→ Код
+
+Скопіювати
+→ скопіювати
+
+Пошук невидимих символів
+→ пошук невидимих символів
+
+Текст
+→ текст
+
+Незвичайні пробіли замінити звичайними
+→ незвичайні пробіли замінити звичайними
+
+Текст без невидимих символів
+→ текст без невидимих символів
+
+# {1} = fmtNumber(total, 0)
+Знайдено невидимих і незвичайних символів: {1}.
+→ знайдено невидимих і незвичайних символів: {1}.
+
+Невидимих символів нема.
+→ невидимих символів нема.
+
+Разів
+→ разів
